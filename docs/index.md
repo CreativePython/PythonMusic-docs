@@ -10,6 +10,8 @@ PythonMusic provides composers and software developers with libraries for music 
 
 PythonMusic is based on Python programming.  It is easy to learn for beginners, and powerful enough for experts.
 
+**NOTE:** The legacy JythonMusic site is still available [here](https://jythonmusic.org).
+
 ---
 
 ## In Education
